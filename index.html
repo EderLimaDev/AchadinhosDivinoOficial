@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Achadinhos Divino - As melhores promoções e ofertas da Amazon selecionadas diariamente para você economizar." />
+  <meta name="keywords" content="promoções amazon, ofertas amazon, descontos, achadinhos, cupons" />
+  <title>Achadinhos Divino – Melhores Ofertas da Amazon</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="Achadinhos Divino - Home">
+        <span class="logo-icon"><i class="fas fa-star"></i></span>
+        <span class="logo-text">
+          Achadinhos<span class="logo-accent">Divino</span>
+        </span>
+      </a>
+
+      <!-- Navigation Desktop -->
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#categorias" class="nav-link">Categorias <i class="fas fa-chevron-down nav-arrow"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#" data-category="eletronicos"><i class="fas fa-mobile-alt"></i> Eletrônicos</a></li>
+              <li><a href="#" data-category="casa"><i class="fas fa-home"></i> Casa e Cozinha</a></li>
+              <li><a href="#" data-category="moda"><i class="fas fa-tshirt"></i> Moda e Acessórios</a></li>
+              <li><a href="#" data-category="beleza"><i class="fas fa-spa"></i> Beleza e Cuidados</a></li>
+              <li><a href="#" data-category="livros"><i class="fas fa-book"></i> Livros e Games</a></li>
+              <li><a href="#" data-category="esportes"><i class="fas fa-dumbbell"></i> Esportes e Lazer</a></li>
+            </ul>
+          </li>
+          <li><a href="#ofertas-dia" class="nav-link">Ofertas do Dia</a></li>
+          <li><a href="#mais-vendidos" class="nav-link">Mais Vendidos</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        </ul>
+      </nav>
+
+      <!-- Search Bar -->
+      <div class="header-search">
+        <form class="search-form" id="search-form" role="search">
+          <input
+            type="search"
+            class="search-input"
+            id="search-input"
+            placeholder="Buscar produtos..."
+            aria-label="Buscar produtos"
+          />
+          <button type="submit" class="search-btn" aria-label="Pesquisar">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação mobile">
+      <div class="mobile-search">
+        <form class="search-form" role="search">
+          <input type="search" class="search-input" placeholder="Buscar produtos..." aria-label="Buscar" />
+          <button type="submit" class="search-btn" aria-label="Pesquisar"><i class="fas fa-search"></i></button>
+        </form>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">🏠 Home</a></li>
+        <li><a href="#categorias" class="mobile-nav-link">📦 Categorias</a></li>
+        <li><a href="#ofertas-dia" class="mobile-nav-link">🔥 Ofertas do Dia</a></li>
+        <li><a href="#mais-vendidos" class="mobile-nav-link">⭐ Mais Vendidos</a></li>
+        <li><a href="#sobre" class="mobile-nav-link">ℹ️ Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge"><i class="fas fa-bolt"></i> Atualizado Diariamente</span>
+          <h1 class="hero-title">
+            Descubra as<br />
+            <span class="gradient-text">Melhores Ofertas</span><br />
+            da Amazon
+          </h1>
+          <p class="hero-subtitle">
+            Promoções selecionadas diariamente para você economizar de verdade. Produtos com desconto real, verificados e organizados para facilitar sua busca.
+          </p>
+          <div class="hero-actions">
+            <a href="#ofertas-dia" class="btn btn-primary btn-lg">
+              <i class="fas fa-tags"></i> Ver Ofertas do Dia
+            </a>
+            <a href="#categorias" class="btn btn-outline btn-lg">
+              Explorar Categorias
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>500+</strong>
+              <span>Ofertas Ativas</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>50%</strong>
+              <span>Desconto Médio</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Verificadas</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card-floating hero-card-1">
+            <div class="hcard-badge">-45%</div>
+            <div class="hcard-info">
+              <i class="fas fa-headphones-alt"></i>
+              <span>Fone Bluetooth</span>
+            </div>
+            <div class="hcard-price">
+              <del>R$ 299</del>
+              <strong>R$ 164</strong>
+            </div>
+          </div>
+          <div class="hero-card-floating hero-card-2">
+            <div class="hcard-badge hcard-badge-orange">FRETE GRÁTIS</div>
+            <div class="hcard-info">
+              <i class="fas fa-blender"></i>
+              <span>Liquidificador Pro</span>
+            </div>
+            <div class="hcard-price">
+              <del>R$ 199</del>
+              <strong>R$ 119</strong>
+            </div>
+          </div>
+          <div class="hero-card-floating hero-card-3">
+            <div class="hcard-badge hcard-badge-green">MAIS VENDIDO</div>
+            <div class="hcard-info">
+              <i class="fas fa-book"></i>
+              <span>Kit de Livros</span>
+            </div>
+            <div class="hcard-price">
+              <del>R$ 89</del>
+              <strong>R$ 49</strong>
+            </div>
+          </div>
+          <div class="hero-circle-bg"></div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#categorias" class="scroll-indicator" aria-label="Rolar para baixo">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ========== TRUST BAR ========== -->
+    <section class="trust-bar" aria-label="Diferenciais">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <i class="fas fa-shield-alt"></i>
+            <div>
+              <strong>Ofertas Verificadas</strong>
+              <span>Cada desconto é confirmado antes de publicar</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-sync-alt"></i>
+            <div>
+              <strong>Atualização Diária</strong>
+              <span>Novas promoções todos os dias</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-amazon"></i>
+            <div>
+              <strong>Direto da Amazon</strong>
+              <span>Você compra com segurança no site oficial</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-percent"></i>
+            <div>
+              <strong>Maior Desconto</strong>
+              <span>Selecionamos só as maiores promoções</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CATEGORIAS ========== -->
+    <section class="section categories-section" id="categorias">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Explorar por Categoria</h2>
+          <p class="section-subtitle">Encontre as melhores ofertas no seu segmento favorito</p>
+        </div>
+
+        <div class="categories-grid" id="categories-grid">
+          <button class="category-card" data-category="eletronicos" aria-label="Ver ofertas de Eletrônicos">
+            <div class="category-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3 class="category-name">Eletrônicos</h3>
+            <span class="category-count">124 ofertas</span>
+          </button>
+
+          <button class="category-card" data-category="casa" aria-label="Ver ofertas de Casa e Cozinha">
+            <div class="category-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3 class="category-name">Casa e Cozinha</h3>
+            <span class="category-count">89 ofertas</span>
+          </button>
+
+          <button class="category-card" data-category="moda" aria-label="Ver ofertas de Moda e Acessórios">
+            <div class="category-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+              <i class="fas fa-tshirt"></i>
+            </div>
+            <h3 class="category-name">Moda e Acessórios</h3>
+            <span class="category-count">67 ofertas</span>
+          </button>
+
+          <button class="category-card" data-category="beleza" aria-label="Ver ofertas de Beleza e Cuidados">
+            <div class="category-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+              <i class="fas fa-spa"></i>
+            </div>
+            <h3 class="category-name">Beleza e Cuidados</h3>
+            <span class="category-count">53 ofertas</span>
+          </button>
+
+          <button class="category-card" data-category="livros" aria-label="Ver ofertas de Livros e Games">
+            <div class="category-icon" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3 class="category-name">Livros e Games</h3>
+            <span class="category-count">41 ofertas</span>
+          </button>
+
+          <button class="category-card" data-category="esportes" aria-label="Ver ofertas de Esportes e Lazer">
+            <div class="category-icon" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+              <i class="fas fa-dumbbell"></i>
+            </div>
+            <h3 class="category-name">Esportes e Lazer</h3>
+            <span class="category-count">38 ofertas</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== OFERTAS RELÂMPAGO ========== -->
+    <section class="section flash-section" id="ofertas-relampago">
+      <div class="container">
+        <div class="section-header flash-header">
+          <div class="flash-title-group">
+            <span class="flash-label"><i class="fas fa-bolt"></i> OFERTAS RELÂMPAGO</span>
+            <h2 class="section-title">Promoções com Tempo Limitado</h2>
+          </div>
+          <div class="countdown-wrapper">
+            <span class="countdown-label">Encerra em:</span>
+            <div class="countdown" id="countdown">
+              <div class="countdown-unit">
+                <span class="countdown-value" id="cd-hours">00</span>
+                <span class="countdown-unit-label">h</span>
+              </div>
+              <span class="countdown-sep">:</span>
+              <div class="countdown-unit">
+                <span class="countdown-value" id="cd-minutes">00</span>
+                <span class="countdown-unit-label">m</span>
+              </div>
+              <span class="countdown-sep">:</span>
+              <div class="countdown-unit">
+                <span class="countdown-value" id="cd-seconds">00</span>
+                <span class="countdown-unit-label">s</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid flash-grid" id="flash-deals-grid">
+          <!-- Flash deals injetados via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== OFERTAS DO DIA ========== -->
+    <section class="section offers-section" id="ofertas-dia">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Ofertas do Dia <span class="section-badge">Hoje</span></h2>
+            <p class="section-subtitle">As melhores promoções selecionadas para você economizar</p>
+          </div>
+          <!-- Filter Tabs -->
+          <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Filtrar por categoria">
+            <button class="filter-tab active" role="tab" data-filter="all" aria-selected="true">Todas</button>
+            <button class="filter-tab" role="tab" data-filter="eletronicos" aria-selected="false">Eletrônicos</button>
+            <button class="filter-tab" role="tab" data-filter="casa" aria-selected="false">Casa</button>
+            <button class="filter-tab" role="tab" data-filter="moda" aria-selected="false">Moda</button>
+            <button class="filter-tab" role="tab" data-filter="beleza" aria-selected="false">Beleza</button>
+            <button class="filter-tab" role="tab" data-filter="livros" aria-selected="false">Livros</button>
+            <button class="filter-tab" role="tab" data-filter="esportes" aria-selected="false">Esportes</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          <!-- Products injetados via JS -->
+        </div>
+
+        <div class="load-more-wrapper">
+          <button class="btn btn-outline btn-lg" id="load-more-btn">
+            <i class="fas fa-plus"></i> Carregar Mais Ofertas
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MAIS VENDIDOS ========== -->
+    <section class="section bestsellers-section" id="mais-vendidos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">🏆 Mais Vendidos</h2>
+            <p class="section-subtitle">Produtos que mais saem — aprovados pela comunidade</p>
+          </div>
+          <a href="#" class="btn btn-ghost">Ver todos <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="products-grid bestsellers-grid" id="bestsellers-grid">
+          <!-- Bestsellers injetados via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <section class="section newsletter-section" aria-label="Newsletter">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="newsletter-content">
+            <span class="newsletter-icon"><i class="fas fa-envelope"></i></span>
+            <h2 class="newsletter-title">Receba Ofertas Exclusivas</h2>
+            <p class="newsletter-desc">Cadastre-se e seja o primeiro a receber as melhores promoções direto no seu e-mail.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="newsletter-input-group">
+              <input
+                type="email"
+                class="newsletter-input"
+                id="newsletter-email"
+                placeholder="seu@email.com"
+                aria-label="Seu e-mail"
+                required
+              />
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> Quero Receber!
+              </button>
+            </div>
+            <p class="newsletter-disclaimer">Sem spam. Cancele quando quiser.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE ========== -->
+    <section class="section about-section" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <span class="section-badge">Quem Somos</span>
+            <h2 class="section-title">O que é o Achadinhos Divino?</h2>
+            <p>
+              Somos um site dedicado a <strong>encontrar e compartilhar as melhores promoções da Amazon</strong> para você. Nosso trabalho é garimpar, verificar e organizar dezenas de ofertas todos os dias para que você economize sem esforço.
+            </p>
+            <p>
+              Toda promoção divulgada aqui é cuidadosamente selecionada. Verificamos se o desconto é real comparando com o histórico de preços, para garantir que você está fazendo um bom negócio.
+            </p>
+            <div class="about-disclaimer">
+              <i class="fas fa-info-circle"></i>
+              <p>
+                <strong>Aviso:</strong> O Achadinhos Divino <strong>não vende produtos</strong>. Apenas indicamos promoções. Como participante do <strong>Programa de Associados da Amazon</strong>, recebemos comissão pelas compras qualificadas efetuadas. Amazon e o logotipo da Amazon são marcas comerciais da Amazon.com, Inc. ou de suas afiliadas.
+              </p>
+            </div>
+          </div>
+          <div class="about-features">
+            <div class="about-feature-card">
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <h3>Preços Verificados</h3>
+                <p>Comparamos com o histórico para garantir descontos reais</p>
+              </div>
+            </div>
+            <div class="about-feature-card">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h3>Atualização Diária</h3>
+                <p>Novas ofertas publicadas todos os dias da semana</p>
+              </div>
+            </div>
+            <div class="about-feature-card">
+              <i class="fas fa-lock"></i>
+              <div>
+                <h3>Compra Segura</h3>
+                <p>Você compra diretamente no site oficial da Amazon</p>
+              </div>
+            </div>
+            <div class="about-feature-card">
+              <i class="fas fa-heart"></i>
+              <div>
+                <h3>Curado com Carinho</h3>
+                <p>Selecionamos apenas o que realmente vale a pena</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-inner container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="Achadinhos Divino">
+            <span class="logo-icon"><i class="fas fa-star"></i></span>
+            <span class="logo-text">Achadinhos<span class="logo-accent">Divino</span></span>
+          </a>
+          <p class="footer-brand-desc">
+            Encontramos as melhores promoções da Amazon para você economizar sem complicação.
+          </p>
+          <div class="footer-social" aria-label="Redes Sociais">
+            <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Telegram" title="Telegram">
+              <i class="fab fa-telegram-plane"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="WhatsApp" title="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube" title="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categorias">Categorias</a></li>
+            <li><a href="#ofertas-dia">Ofertas do Dia</a></li>
+            <li><a href="#ofertas-relampago">Ofertas Relâmpago</a></li>
+            <li><a href="#mais-vendidos">Mais Vendidos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Categorias</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-category="eletronicos">Eletrônicos</a></li>
+            <li><a href="#" data-category="casa">Casa e Cozinha</a></li>
+            <li><a href="#" data-category="moda">Moda e Acessórios</a></li>
+            <li><a href="#" data-category="beleza">Beleza e Cuidados</a></li>
+            <li><a href="#" data-category="esportes">Esportes e Lazer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Institucional</h4>
+          <ul class="footer-links">
+            <li><a href="#sobre">Sobre Nós</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-disclaimer">
+          <i class="fas fa-info-circle"></i>
+          <p>
+            Achadinhos Divino não vende produtos, apenas indicamos promoções. Como participante do Programa de Associados da Amazon, recebemos comissão pelas compras qualificadas efetuadas. Amazon e o logotipo da Amazon são marcas comerciais da Amazon.com, Inc. ou de suas afiliadas.
+          </p>
+        </div>
+        <p class="footer-copy">© 2025 Achadinhos Divino. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <!-- JS -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
